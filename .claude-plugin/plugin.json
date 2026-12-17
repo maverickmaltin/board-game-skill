@@ -1,0 +1,10 @@
+{
+  "name": "board-game",
+  "description": "Five free Claude skills that make a board game about literally anything, ready to print: the whole game from one sentence, the board, every card and piece, rules anyone can learn in five minutes, and a roast deck that puts your friends' inside jokes and embarrassing stories on cards. The whole thing comes out as one PDF you print at home.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/board-game-skill",
+  "repository": "https://github.com/maverickmaltin/board-game-skill",
+  "license": "MIT",
+  "keywords": ["board game", "card game", "game design", "print and play", "printable", "roast", "party game", "game night", "rules", "PDF"]
+}

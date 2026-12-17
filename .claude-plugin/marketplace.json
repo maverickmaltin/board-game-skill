@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "board-game-skill",
+  "description": "The Board Game skill: five free Claude skills that make a board game about anything, ready to print, plus a roast deck about your friends",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "board-game",
+      "description": "Five Claude skills for your own board game: the whole game from one sentence, the board, every card and piece, rules you learn in five minutes, and a roast deck, all in one PDF to print at home.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/board-game-skill"
+    }
+  ]
+}
